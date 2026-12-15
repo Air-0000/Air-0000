@@ -82,7 +82,7 @@ $$\hat{\mathbf{p}} = \left(\Sigma_e^{-1} + \tilde{\Sigma}_c^{-1}\right)^{-1}\lef
 
 | 项目 / 课题 | 成果与核心工作 | 公开代码 |
 | :--- | :--- | :--- |
-| **OnSite 港区自动驾驶运力调度 & 校级大创** | 2026 OnSite 第九赛道**全国第 8 名**（队长独立完成全部方案与代码，80 场景官方总得分 **`212,418.31`**）；主持校级大创（2026.11—2028.11），基于云塘校区「理工快跑」929 单实测线建模时空错配度 $\mathcal{M}=\mathcal{M}_{\text{T}}+\mathcal{M}_{\text{S}}$ 与人/无人车/机器人同步调度（ALNS + DES）。 | [OnSite-Transportation](https://github.com/Air-0000/OnSite-Transportation) |
+| **OnSite 港区自动驾驶运力调度 & 校级大创** | 2026 OnSite 第九赛道**全国第 8 名**（队长独立完成全部方案与代码，80 场景官方总得分 **`212,418.31`**）；主持校级大创（2026.11—2028.11），基于云塘校区「理工快跑」929 单实测线建模时空错配度 $`\mathcal{M}=\mathcal{M}_{\text{T}}+\mathcal{M}_{\text{S}}`$ 与人/无人车/机器人同步调度（ALNS + DES）。 | [OnSite-Transportation](https://github.com/Air-0000/OnSite-Transportation) |
 | **AIC 2026 多模态视觉与遥感分割** | 第八届全球校园人工智能算法精英大赛**国赛二等奖 × 2**：城市场景 RGB + IR + Depth 三模态检测（公开仓对应 DEIMv2 / Sovereign V23，Phase 2 官方提交 `53.555`；团队获奖主力为 Co-DINO 三模态方案，严格区分归属）与无人机遥感分割（LoveDA → 教师/伪标签/学生蒸馏 → 六视图推理，官方分 **`73.321759`**）。 | [AIC2026-multimodal-detection](https://github.com/Air-0000/AIC2026-multimodal-detection) |
 | **“韬”智能杯 3D 芯片 EDA 算法演化** | 第八届 AIC 首届 EDA 专项赛**双国三**（物理设计协同演化全国第 6、网表切分目标演化全国第 5；全智赛组委会〔2026〕149/145 号），搭建统一演化 harness v0.1 内核与 mock 联调体系。 | [通知与记录](https://zyliu.pages.dev/evidence.html#eda-evidence) |
 | **RS Analysis & 遥感 / 开放词汇 / 世界模型** | 2.6M 轻量遥感建筑分割（mIoU `87.7%`）与双时相变化检测（F1 `65.0%`）；3DGS 世界模型研究题设；Qwen2.5 开放词汇增强与 YOLOv8 DBB / DCNv4 算子探索。 | [RS_Analysis](https://github.com/Air-0000/RS_Analysis) · [3dgs-snn-world-model](https://github.com/Air-0000/3dgs-snn-world-model) · [llm-semantic-detection](https://github.com/Air-0000/llm-semantic-detection) |
